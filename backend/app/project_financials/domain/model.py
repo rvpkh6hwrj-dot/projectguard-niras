@@ -227,3 +227,9 @@ class ProjectFilter:
     search: str | None = None
     status: ProjectStatus | None = None
     project_type: ProjectType | None = None
+
+
+if self.actual_cost.currency != self.estimate_to_complete.currency:
+    raise DomainError(
+        "Actual Cost og Estimate to Complete skal have samme valuta"
+    )
